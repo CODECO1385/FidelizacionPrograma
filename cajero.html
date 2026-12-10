@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fourth Café — Caja</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="caja-top"><div class="logo">Fourth Café · Caja</div>
+  <div><a href="index.html">App del cliente</a><a href="dashboard.html">Dashboard</a></div></header>
+<main class="wrap">
+  <section class="panel">
+    <h2>Registrar compra</h2>
+    <label class="field">Buscar cliente (nombre o teléfono)<input id="buscar" autocomplete="off"></label>
+    <div id="resultados" class="results"></div>
+    <p id="elegido" class="elegido">Ningún cliente seleccionado</p>
+    <div class="two">
+      <label class="field">Monto de la compra ($)<input id="monto" type="number" min="1" step="0.01" inputmode="decimal"></label>
+      <label class="field">Número de ticket<input id="ticket" autocomplete="off"></label>
+    </div>
+    <p id="preview" class="preview">Sumará 0 puntos</p>
+    <button class="btn" id="registrar">Registrar compra</button>
+  </section>
+  <section class="panel">
+    <h2>Nuevo cliente</h2>
+    <div class="two">
+      <label class="field">Nombre<input id="n-nombre" autocomplete="off"></label>
+      <label class="field">Teléfono (10 dígitos)<input id="n-tel" inputmode="numeric" autocomplete="off"></label>
+    </div>
+    <button class="btn ghost" id="crear">Agregar cliente</button>
+  </section>
+  <section class="panel">
+    <h2>Últimos movimientos</h2>
+    <table><thead><tr><th>Fecha</th><th>Cliente</th><th>Actividad</th><th>Puntos</th></tr></thead><tbody id="ultimos"></tbody></table>
+  </section>
+</main>
+<div id="modal-root"></div>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cajero.js"></script>
+</body>
+</html>
